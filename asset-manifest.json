@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/e-commerce-eit/static/css/main.f855e6bc.css",
+    "main.js": "/e-commerce-eit/static/js/main.b749d2f3.js",
+    "static/js/453.c36741cf.chunk.js": "/e-commerce-eit/static/js/453.c36741cf.chunk.js",
+    "index.html": "/e-commerce-eit/index.html",
+    "main.f855e6bc.css.map": "/e-commerce-eit/static/css/main.f855e6bc.css.map",
+    "main.b749d2f3.js.map": "/e-commerce-eit/static/js/main.b749d2f3.js.map",
+    "453.c36741cf.chunk.js.map": "/e-commerce-eit/static/js/453.c36741cf.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.b749d2f3.js"
+  ]
+}
